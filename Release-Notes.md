@@ -1,3 +1,24 @@
+## version 1.3.0
+* add MSI authentication
+* fix a couple of log levels
+* clean up logging when using MSI
+* add deployment of MSI extension to CLI  
+
+## version 1.2.9
+* refactor code that determines message categories
+* add tenant-based messages
+* fix error 127, fix messageHandler tenandId
+* add comments to bash scripts  
+
+## version 1.2.8
+* fix up Azure AD logs sourceType  
+
+## version 1.2.7
+* add support for Azure AD sign-in logs  
+
+## version 1.2.6
+* fix am_depends_win.cmd  
+
 ## version 1.2.5
 * added AAD logs, Audit and Sign In, along with two new sourceTypes to accommodate. 
 * improved handling of "errors" that arise when polling the hubs for existence. These "errors" only surface in splunkd.log when ExecProcessor logging is set to 'debug' level.
