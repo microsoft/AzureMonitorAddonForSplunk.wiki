@@ -8,4 +8,5 @@
 * [[Configuration | configuration]]
   * [[Splunk | configuration-of-splunk]]
   * [[Azure | configuration-of-azure]]
+* [[MSI Authentication | msi-authentication]]
 * [[Release Notes]]
