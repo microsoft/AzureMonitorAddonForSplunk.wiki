@@ -1,3 +1,6 @@
+## version 1.3.1 (preview in the v131 branch)
+* adds messaging that will help when network connectivity from Splunk box to the internet is obscured by firewall  
+
 ## version 1.3.0
 * add MSI authentication
 * fix a couple of log levels
