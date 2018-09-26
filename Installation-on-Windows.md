@@ -5,16 +5,17 @@
 
 ## Python Dependencies
 * Open a command window and execute the following:
-  * Install Python 2.7. Here's the [link](https://www.python.org/downloads/release/python-2712/).
-  * `pip install` puts files into `c:\python27\lib\site-packages` regardless of where you execute it from.
-  * `pip install adal` 
-  * `pip install splunk-sdk` 
-  * `pip install futures` 
+  * Install Python 2.7.12+. Here's the [link](https://www.python.org/downloads/release/python-2712/).
+  * Add python and pip to the path: c:\Python27;c:\Python27\scripts
+  * `pip install msrestazure -t "%SPLUNK_HOME%\etc\apps\TA-Azure_Monitor\bin"`  
+  * `pip install splunk-sdk -t "%SPLUNK_HOME%\etc\apps\TA-Azure_Monitor\bin"` 
+  * `pip install futures -t "%SPLUNK_HOME%\etc\apps\TA-Azure_Monitor\bin"` 
 
 ## Node.js Dependencies
 * Install Nodejs from [here](https://nodejs.org/en/download)  
+* The actual requirement is that npm is available on the system.
 * Open a command window.  
-* `cd $SPLUNK_HOME/etc/apps/TA-Azure_Monitor/bin/app`
+* `cd "%SPLUNK_HOME%/etc/apps/TA-Azure_Monitor/bin/app"`
 * `npm install`
 
 ## Last step
