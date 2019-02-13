@@ -24,7 +24,7 @@ NOTE: The Metrics data input is the only one that uses subscriptionID. The Activ
 | SPNTenantID | \<guid\> | the tenant id of your Azure AD tenant |
 | SPNApplicationID | \<guid\> | the application id of your service principal |
 | SPNApplicationKey | \<password\> | the secret key to the service principal |
-| eventHubNamespace | string | the name of your Event Hub |
+| eventHubNamespace | string | your Event Hub namespace name |
 | subscriptionId | \<guid\> | your Azure subscription ID |
 | vaultName | string | the name of your Key Vault |
 | secretName | string | the name of the secret containing the "real work" credentials |
