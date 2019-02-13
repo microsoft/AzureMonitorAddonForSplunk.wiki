@@ -1,4 +1,10 @@
-## version 1.3.1 (preview in the v131 branch)
+## version 1.3.2  
+* removes default hub names from hubs.json  
+* hubs.json must be tailored to fit your environment  
+* fixes a couple of log outputs in checkpoints.js  
+* removes spl files from the packages folder. find these in Releases.  
+
+## version 1.3.1 
 * adds messaging that will help when network connectivity from Splunk box to the internet is obscured by firewall  
 
 ## version 1.3.0
