@@ -1,6 +1,6 @@
 ## version 1.3.2  
 * removes default hub names from hubs.json  
-* hubs.json must be tailored to fit your environment  
+* hubs.json must be tailored to fit your environment. See [here](https://github.com/Microsoft/AzureMonitorAddonForSplunk/wiki/Configuration-of-Splunk#hubsjson) for details.  
 * fixes a couple of log outputs in checkpoints.js  
 * removes spl files from the packages folder. find these in Releases.  
 
