@@ -66,7 +66,9 @@ Activity Log messages are given distinctive sourcetype by the code as follows:
 ### hubs.json
 Found in TA-Azure_Monitor/bin/app
 
-This file contains a list of the event hubs used by diagnostic logs, which equates to a list of the log categories available for resources that emit diagnostic logs. This file should not be usually be editted. The value associated with each key is how the program looks up the resource id in messages coming from any particular hub. If you don't want a particular hub to be drained of messages and indexed in Splunk, remove the line from the file.
+This file contains a list of the event hubs used by diagnostic logs, which equates to a list of the log categories available for resources that emit diagnostic logs. This file **must** be be edited for a new installation. The value associated with each hub (key) is how the program looks up the ARM resource id in messages coming from any particular Azure resource. In all but one case, the value is "resourceId". The one exceptional case is the hub for Workflow Runtime, the default hub name of which is "insights-logs-workflowruntime".  
+
+#### IMPORTANT: Do not list hubs in hubs.json that do not actually exist in the hub namespace. To see a list of hubs in the hub namespace, go to the Event Hub blade in the Azure portal. On the left menu you'll see "Event Hubs".  
 
 ### sourcetypes.json
 Found in TA-Azure_Monitor/bin
