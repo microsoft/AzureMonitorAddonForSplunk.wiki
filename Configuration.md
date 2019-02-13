@@ -3,7 +3,8 @@ At the highest level, configuration is about setting up Splunk to monitor Azure 
 Broadly speaking these configuration tasks are:
 
 ## Splunk
-* Create and configure an instance of each desired data input (activity logs, diagnostic logs, metrics) for each subscription (monitoring target).
+* Create and configure an instance of each desired data input (activity logs, diagnostic logs, metrics) for each subscription (monitoring target).  
+* Tailor hubs.json to your environment as detailed [here](https://github.com/Microsoft/AzureMonitorAddonForSplunk/wiki/Configuration-of-Splunk#hubsjson).
 
 ## Azure
 * For the Activity Log, configure it to sink to an Event Hub.
