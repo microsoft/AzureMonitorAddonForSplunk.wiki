@@ -3,6 +3,7 @@
 * hubs.json must be tailored to fit your environment. See [here](https://github.com/Microsoft/AzureMonitorAddonForSplunk/wiki/Configuration-of-Splunk#hubsjson) for details.  
 * fixes a couple of log outputs in checkpoints.js  
 * removes spl files from the packages folder. find these in Releases.  
+* find this release [here](https://github.com/Microsoft/AzureMonitorAddonForSplunk/releases/tag/v1.3.2).  
 
 ## version 1.3.1 
 * adds messaging that will help when network connectivity from Splunk box to the internet is obscured by firewall  
