@@ -24,6 +24,8 @@ Switch on diagnostics and go through the configuration of the event hub as shown
 
 [[images/diagnosticLogs3.PNG]]  
 
+Most resources allow you to pick the hub name or leave it blank to use the default hub name. If you pick the name,  you must also create the hub in the hub namespace. Give it a name such as "insights-logs-diagnostics" and **[mandatory] set the number of partitions to 4**.  
+
 ## Metrics
 
 Full details regarding metrics are on this page: [Overview of metrics in Microsoft Azure](https://docs.microsoft.com/en-us/azure/monitoring-and-diagnostics/monitoring-overview-metrics). As it states, metrics for resources that emit them are available at all times without any additional configuration. To reduce the volume and avoid collecting data that you don't want, the add-on looks at the Metrics tag associated with each resource. 
